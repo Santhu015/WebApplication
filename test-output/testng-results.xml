@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="3" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-06T11:43:52 IST" name="Suite" finished-at="2025-11-06T11:44:11 IST" duration-ms="18544">
+    <groups>
+      <group name="regression">
+        <method signature="TC_0002RegistrationTest.verify_registration()[pri:0, instance:testcases.TC_0002RegistrationTest@4bff7da0]" name="verify_registration" class="testcases.TC_0002RegistrationTest"/>
+      </group> <!-- regression -->
+      <group name="master">
+        <method signature="TC_0002RegistrationTest.verify_registration()[pri:0, instance:testcases.TC_0002RegistrationTest@4bff7da0]" name="verify_registration" class="testcases.TC_0002RegistrationTest"/>
+      </group> <!-- master -->
+    </groups>
+    <test started-at="2025-11-06T11:43:52 IST" name="Test" finished-at="2025-11-06T11:44:11 IST" duration-ms="18544">
+      <class name="testcases.TC_0002RegistrationTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testcases.TC_0002RegistrationTest@4bff7da0]" started-at="2025-11-06T11:43:53 IST" name="setup" finished-at="2025-11-06T11:44:06 IST" duration-ms="13242" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_registration()[pri:0, instance:testcases.TC_0002RegistrationTest@4bff7da0]" started-at="2025-11-06T11:44:06 IST" name="verify_registration" finished-at="2025-11-06T11:44:10 IST" duration-ms="4188" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_registration -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testcases.TC_0002RegistrationTest@4bff7da0]" started-at="2025-11-06T11:44:10 IST" name="teardown" finished-at="2025-11-06T11:44:11 IST" duration-ms="396" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testcases.TC_0002RegistrationTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

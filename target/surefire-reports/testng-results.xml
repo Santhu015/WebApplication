@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="3" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-06T14:15:26 IST" name="Suite" finished-at="2025-11-06T14:15:47 IST" duration-ms="20504">
+    <groups>
+      <group name="sanity">
+        <method signature="TC_0001LoginTest.verify_login()[pri:0, instance:testcases.TC_0001LoginTest@57bc27f5]" name="verify_login" class="testcases.TC_0001LoginTest"/>
+      </group> <!-- sanity -->
+      <group name="master">
+        <method signature="TC_0001LoginTest.verify_login()[pri:0, instance:testcases.TC_0001LoginTest@57bc27f5]" name="verify_login" class="testcases.TC_0001LoginTest"/>
+      </group> <!-- master -->
+    </groups>
+    <test started-at="2025-11-06T14:15:26 IST" name="Test" finished-at="2025-11-06T14:15:47 IST" duration-ms="20504">
+      <class name="testcases.TC_0001LoginTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testcases.TC_0001LoginTest@57bc27f5]" started-at="2025-11-06T14:15:27 IST" name="setup" finished-at="2025-11-06T14:15:44 IST" duration-ms="17323" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_login()[pri:0, instance:testcases.TC_0001LoginTest@57bc27f5]" started-at="2025-11-06T14:15:44 IST" name="verify_login" finished-at="2025-11-06T14:15:47 IST" duration-ms="2363" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_login -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testcases.TC_0001LoginTest@57bc27f5]" started-at="2025-11-06T14:15:47 IST" name="teardown" finished-at="2025-11-06T14:15:47 IST" duration-ms="276" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testcases.TC_0001LoginTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
